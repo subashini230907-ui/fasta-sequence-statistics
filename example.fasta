@@ -1,0 +1,6 @@
+>seq1 example DNA sequence
+ATGCGCGTA
+>seq2 sequence with ambiguous base
+ATATNNGCC
+>seq3 short sequence
+GGCC

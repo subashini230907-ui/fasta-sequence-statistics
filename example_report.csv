@@ -1,0 +1,4 @@
+sequence_id,description,length,gc_percent,composition
+seq1,seq1 example DNA sequence,9,55.56,A:2;C:2;G:3;T:2
+seq2,seq2 sequence with ambiguous base,9,33.33,A:2;C:2;G:1;N:2;T:2
+seq3,seq3 short sequence,4,100.0,C:2;G:2
